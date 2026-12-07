@@ -559,8 +559,6 @@ final class FlightAvoidance {
     }
 
     boolean isKeyPhysicallyPressed(KeyMapping binding) {
-        // menu or chat open, keyboard isn't steering
-        if (mc.gui.screen() != null) return false;
         InputConstants.Key key = InputConstants.getKey(binding.saveString());
         if (key.getType() != InputConstants.Type.KEYBOARD) return binding.isDown();
 
